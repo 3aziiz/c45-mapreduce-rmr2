@@ -1,0 +1,5 @@
+d <- read.csv("data/raw/adult.csv", stringsAsFactors = TRUE)
+cat("Dimensions:", dim(d), "\n")
+print(str(d))
+print(table(d$income))
+cat("Valeurs '?':", sum(d == "?"), "\n")

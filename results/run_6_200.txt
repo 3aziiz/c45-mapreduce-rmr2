@@ -1,0 +1,25 @@
+NULL
+Niveau termine | jobs MapReduce : 1 | noeuds : 4 
+Niveau termine | jobs MapReduce : 2 | noeuds : 23 
+Niveau termine | jobs MapReduce : 3 | noeuds : 93 
+Niveau termine | jobs MapReduce : 4 | noeuds : 351 
+Niveau termine | jobs MapReduce : 5 | noeuds : 560 
+Niveau termine | jobs MapReduce : 6 | noeuds : 650 
+Niveau termine | jobs MapReduce : 7 | noeuds : 650 
+
+=== C4.5 MapReduce (rmr2, backend local) ===
+Attribut a la racine : capital.gain 
+Temps total (s) : 7.56 
+Nombre de jobs MapReduce : 7 
+Accuracy sur test : 84.12 %
+Matrice de confusion :
+       Predit
+Reel    <=50K >50K
+  <=50K  6317  447
+  >50K    990 1295
+Nombre de feuilles : 586 | Taille de l'arbre : 650 
+
+=== Comparaison ===
+                Methode Accuracy Temps_s
+1  C4.5 classique (J48)    84.34    0.48
+2 C4.5 MapReduce (rmr2)    84.12    7.56
